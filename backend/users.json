@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1777733472783,
+    "username": "student",
+    "password": "$2b$10$.klRl1nFJt.Hki2R73Iec.7OU55JE3jSulhpiCb3G.MV0RwF5LwLm",
+    "role": "student"
+  },
+  {
+    "id": 1777734056433,
+    "username": "Abduqahhor",
+    "password": "$2b$10$iuSRhFWfNWckWrimBTEGUuYLO3GxQ4gkECqEMXM9t19TcBKaEYjuu",
+    "role": "admin"
+  },
+  {
+    "id": 1777735000001,
+    "username": "anvar",
+    "password": "$2b$10$.klRl1nFJt.Hki2R73Iec.7OU55JE3jSulhpiCb3G.MV0RwF5LwLm",
+    "role": "teacher"
+  },
+  {
+    "id": 1777735000002,
+    "username": "malika",
+    "password": "$2b$10$.klRl1nFJt.Hki2R73Iec.7OU55JE3jSulhpiCb3G.MV0RwF5LwLm",
+    "role": "teacher"
+  }
+]
